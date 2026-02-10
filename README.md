@@ -87,4 +87,32 @@ Tu pourrais le distribuer en **print & play PDF** gratuit pour l'aspect viral, o
 
 ---
 
-Où tu veux creuser ?
+**Carte "Retour du Monopole Monétaire"**
+
+> *Les banques centrales reprennent le contrôle. La crypto devient illégale.*
+> - Toute crypto doit être convertie en FIAT immédiatement (au taux actuel, potentiellement crashé)
+> - OU planquée : tu gardes mais tu ne peux plus l'utiliser pendant X tours (risque de confiscation si tu tombes sur certaines cases)
+
+---
+
+**Mécaniques dérivées :**
+
+| Carte | Effet |
+|-------|-------|
+| *"CBDC obligatoire"* | Toutes les transactions passent par la banque — elle prélève 5% sur chaque échange |
+| *"Cash interdit"* | Tu ne peux plus payer en billets physiques, tout doit être tracé |
+| *"Amnistie fiscale"* | Tu peux légaliser ta crypto planquée, mais tu paies 30% |
+| *"Résistance cypherpunk"* | Contre-carte : annule une régulation pour 2 tours |
+| *"Monero sauve la mise"* | Ta crypto planquée devient intraçable, immunité aux confiscations |
+
+---
+
+**Le game loop devient politique :**
+
+1. Phase "Far West" — tout est permis, volatilité maximale
+2. Phase "Régulation" — contraintes, choix de se conformer ou résister
+3. Phase "Effondrement fiat" — retour possible à la liberté monétaire
+
+Le gagnant n'est pas juste le plus riche — c'est celui qui a **navigué les cycles** sans se faire écraser par le système ou le marché.
+
+Ça reflète exactement le monde réel.
